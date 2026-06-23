@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi 👋, I'm Aishwarya Donthi
 
-<!--
-**donthiaishwarya/donthiaishwarya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE Student | Aspiring Software Engineer | Java & Python
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 B.Tech CSE Student (2027 Graduate)
+- 💻 Learning Java and Python
+- 🌱 Exploring Full Stack Development
+- ⚙️ Working on ServiceNow Projects
+- 🎯 Goal: Software Engineer
+
+---
+
+## 🛠 Tech Stack
+
+- ☕ Java
+- 🐍 Python
+- 🌐 HTML, CSS, JavaScript
+- 🗄 MySQL
+- 🔧 Git & GitHub
+- ⚙️ ServiceNow
+
+---
+
+## 🚀 Featured Project
+
+### Smart Campus Management System
+
+✔ QR-based issue reporting
+
+✔ Service Portal
+
+✔ Flow Designer automation
+
+✔ Email notifications
+
+✔ Priority routing
+
+✔ Dashboard analytics
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn: YOUR LINKEDIN URL
+
+Email: YOUR EMAIL
