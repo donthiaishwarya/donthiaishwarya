@@ -1,16 +1,16 @@
 # Hi 👋, I'm Aishwarya Donthi
 
-### CSE Student | Aspiring Software Engineer | Java & Python
-
+### CSE Student | Aspiring Software Engineer | Java | Python | ServiceNow
 ---
 
 ## 🚀 About Me
 
-- 🎓 B.Tech CSE Student (2027 Graduate)
-- 💻 Learning Java and Python
-- 🌱 Exploring Full Stack Development
-- ⚙️ Working on ServiceNow Projects
-- 🎯 Goal: Software Engineer
+* 🎓 B.Tech Computer Science and Engineering Student (2027 Graduate)
+* 💻 Proficient in Java, Python, HTML, CSS, and JavaScript
+* 🌱 Exploring Full Stack Development and Data Structures & Algorithms
+* ⚙️ Building real-world applications using ServiceNow
+* 🚀 Passionate about software development and problem-solving
+* 🎯 Aspiring Software Engineer
 
 ---
 
@@ -27,7 +27,7 @@
 
 ## 🚀 Featured Project
 
-### Smart Campus Management System
+### Smart Campus Management System(SERVICE NOW)
 
 ✔ QR-based issue reporting
 
@@ -41,10 +41,17 @@
 
 ✔ Dashboard analytics
 
+## 🌦️ Weather-Based Event Manager
+
+Tech Stack: Python
+
+Weather-based event recommendations
+Data processing and analysis
+
 ---
 
 ## 📫 Connect With Me
 
-LinkedIn: YOUR LINKEDIN URL
+LinkedIn:www.linkedin.com/in/aishwarya-donthi-25bb42328
 
-Email: YOUR EMAIL
+Email: donthiaishwarya@gmail.com
