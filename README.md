@@ -41,12 +41,6 @@
 
 ✔ Dashboard analytics
 
-## 🌦️ Weather-Based Event Manager
-
-Tech Stack: Python
-
-Weather-based event recommendations
-Data processing and analysis
 
 ---
 
